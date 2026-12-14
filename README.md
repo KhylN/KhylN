@@ -6,6 +6,8 @@
 </p>
 
 <p align="center">
+  <a href="https://khylnad.com/"><img src="assets/contact-website.svg" alt="Visit Khyl Nad’s website" width="154" height="50" /></a>
+  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/khyl-nad"><img src="assets/contact-linkedin.svg" alt="Connect with Khyl on LinkedIn" width="154" height="50" /></a>
   &nbsp;&nbsp;
   <a href="mailto:khylanad@gmail.com"><img src="assets/contact-email.svg" alt="Email Khyl at khylanad@gmail.com" width="154" height="50" /></a>
@@ -21,32 +23,6 @@ I'm **Khyl**, a full-stack software developer based in **Calgary, Canada**. I bu
     <img src="assets/education-card.svg" alt="BSc Computer Science — University of Alberta. Mathematics Minor." width="100%" />
   </picture>
 </p>
-
-<br />
-
-## Selected work
-
-<p>
-  <a href="https://mecsimcalc.com/">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/project-mecsimcalc-mobile.svg" />
-      <img src="assets/project-mecsimcalc.svg" alt="MecSimCalc — Python applications, made interactive. Visit the project website." width="100%" />
-    </picture>
-  </a>
-</p>
-<p>A cloud-based education platform for hosting interactive Python-powered web applications.</p>
-<p><code>Python</code> <code>Interactive apps</code> <code>Cloud platform</code></p>
-
-<p>
-  <a href="https://pipelinereliability.com/">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/project-pipeline-mobile.svg" />
-      <img src="assets/project-pipeline.svg" alt="Pipeline Reliability — Engineering analysis at scale. Visit the project website." width="100%" />
-    </picture>
-  </a>
-</p>
-<p>A civil engineering platform for industrial pipeline analysis, with large file processing, asynchronous job queues, and AWS-backed scalability.</p>
-<p><code>Engineering tools</code> <code>System Design</code> <code>AWS</code></p>
 
 <br />
 
@@ -125,6 +101,8 @@ I'm **Khyl**, a full-stack software developer based in **Calgary, Canada**. I bu
 
 <p align="center">
   <strong>Hello, world. Let's connect!</strong><br /><br />
+  <a href="https://khylnad.com/"><img src="assets/contact-website.svg" alt="Visit Khyl Nad’s website" width="154" height="50" /></a>
+  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/khyl-nad"><img src="assets/contact-linkedin.svg" alt="Connect with Khyl on LinkedIn" width="154" height="50" /></a>
   &nbsp;&nbsp;
   <a href="mailto:khylanad@gmail.com"><img src="assets/contact-email.svg" alt="Email Khyl at khylanad@gmail.com" width="154" height="50" /></a>
