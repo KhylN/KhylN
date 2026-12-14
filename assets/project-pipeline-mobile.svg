@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="158" viewBox="0 0 600 158" role="img" aria-labelledby="title desc">
+<title id="title">Pipeline Reliability — Engineering analysis at scale.</title>
+<desc id="desc">Open the Pipeline Reliability project website.</desc>
+<rect x="1" y="1" width="598" height="156" rx="12" fill="#141B24" stroke="#2B3643"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+<text x="552" y="42" fill="#687786" font-size="13" font-weight="500">02</text>
+<text x="26" y="54" fill="#EDF2F7" font-size="32" font-weight="650" letter-spacing="-.7">Pipeline Reliability</text>
+<text x="26" y="89" fill="#A2AFBD" font-size="21">Engineering analysis at scale.</text>
+<text x="26" y="131" fill="#A8C5DC" font-size="17" font-weight="550">View project</text>
+<path d="M135 130l9-9m-9 0h9v9" fill="none" stroke="#A8C5DC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
