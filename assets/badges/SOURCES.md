@@ -28,11 +28,11 @@ Static badges generated with [Shields.io](https://shields.io/badges/static-badge
 | Tailwind CSS | Shields.io / Simple Icons: tailwindcss |
 | TypeScript | Shields.io / Simple Icons: typescript |
 
-Presentation adjustment: badges use a 6px rounded clipping rectangle. Original colors, dimensions, text and embedded logos are preserved.
+Presentation: active badges share #161B22 backgrounds, #30363D borders and #E6EDF3 labels. The 36px pills use 12px semibold text inside 40px canvases. Colored icons occupy 24px slots, with wider slots for .NET/AWS wordmarks and extra room for fine SQL Server/MySQL artwork. Icon viewports are fitted to the original artwork bounds; all path geometry and tool names are preserved. Colors are lightened for at least 7:1 icon contrast, or 9:1 for detailed logos. Prior colorful and small dark versions are retained in local comparison checkpoints.
 
 ## Additional tools
 
-Additional badges use the same Shields.io style and 6px rounded clipping. ASP.NET Core uses the .NET logo; SSMS uses the SQL Server logo; Codex uses the OpenAI logo. SQL, Entity Framework Core, IIS Server and CI/CD use generic database/server/pipeline symbols.
+Additional badges use the same dark chip presentation described above. ASP.NET Core uses the .NET logo; SSMS uses the SQL Server logo; Codex uses the OpenAI logo. SQL, Entity Framework Core, IIS Server and CI/CD use generic database/server/pipeline symbols.
 
 | Badge | Logo source |
 | --- | --- |
